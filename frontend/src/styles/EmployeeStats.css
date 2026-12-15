@@ -1,0 +1,254 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@400;500;600;700&display=swap");
+
+.form-search{
+    width: 90%;
+    display: flex;
+    margin: 0 auto 20px auto;
+    border: 1px solid #af8382;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #e9dcd6;
+  box-sizing: border-box
+}
+
+.form-search input {
+  flex: 1;
+  border: none;
+  background-color: transparent;
+  padding: 10px 16px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  color: #664242;
+  outline: none;
+}
+.form-search input::placeholder {
+  color: #8c7a76;
+}
+
+.form-search button {
+  border: none;
+  border-left: 1px solid #af8382;
+  background-color: #af8382;
+  color: #e9dcd6;
+  padding: 10px 24px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.form-search button:hover {
+  background-color: #523333;
+}
+.error-message {
+  width: 90%;
+  margin: 0 auto 20px auto;
+  padding: 12px 16px;
+  box-sizing: border-box;
+  background-color: #4a2323; 
+  border: 1px solid #d47a7a; 
+  border-radius: 10px;
+  color: #f8d7da; 
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  text-align: center;
+}
+
+.stats-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+  text-align: left;
+  width: 90%;
+  margin: 0 auto;
+  background-color: #e9dcd6;
+  border: 1px solid #af8382;
+  border-radius: 10px;
+  padding: 24px;
+  color: #664242;
+  font-family: "Montserrat", sans-serif;
+
+}
+.card-info{
+    padding-right: 24px;
+    border-right:1px solid #af8382 ;
+}
+
+.employee-actions{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.employee-actions button {
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.button-create{
+   background-color: #664242;
+  color: #e9dcd6;
+  border: 1px solid #af8382;
+}
+
+.button-edit,
+.button-delete {
+  background-color: #e9dcd6;
+  color: #664242;
+  border: 1px solid #af8382;
+}
+
+.select-depart,
+.input-atId {
+  height: 34px;
+  box-sizing: border-box;
+  padding: 6px 10px;
+  margin-top: 10px;
+
+  border: 1px solid #af8382;
+  border-radius: 6px;
+  background-color: #e9dcd6;
+  color: #664242;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  outline: none;
+}
+
+.select-depart {
+  min-width: 130px;
+  cursor: pointer;
+}
+
+.input-atId {
+  width: 180px;
+}
+
+.input-atId::placeholder {
+  color: #8c7a76;
+}
+
+
+h2{
+    font-family: 'Cormorant SC', serif;
+}
+
+.row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.row dt{
+    color: #746770;
+    font-size: 14px;
+}
+.row dd{
+    font-weight: 600;
+    margin: 0;
+}
+
+.row dt::after {
+  content: ":";
+}
+
+
+.stats-log {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+
+.attendance2-table {
+ flex: 1;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  background-color: #e9dcd6;
+  color: #664242;
+  font-family: "Montserrat", sans-serif;
+  text-align: left;
+
+}
+
+.attendance2-table th,
+.attendance2-table td {
+   border-right: 1px solid #af8382;
+  border-bottom: 1px solid #af8382;
+  padding: 10px 14px;
+  white-space: nowrap;
+}
+
+.attendance2-table th {
+  font-weight: 600;
+}
+
+.attendance2-table th:first-child,
+.attendance2-table td:first-child {
+  border-left: 1px solid #af8382;
+  width: 40px;
+  text-align: center;
+}
+
+
+.header {
+  font-family: "Cormorant SC", serif;
+  color: #e9dcd6;
+}
+
+.filter2 {
+  position: relative;
+  order: 2;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.filter2-main-button {
+  display: block;
+  background-color: #664242;
+  color: #e9dcd6;
+  font-family: "Montserrat", sans-serif;
+  border-radius: 8px;
+  border: 1px solid #af8382;
+  padding: 8px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.input2-date {
+  position: absolute;
+  top: 100%;
+  margin-top: 6px;
+  right: 0;
+  white-space: nowrap;
+  z-index: 10;
+  background-color: #664242;
+  border: 1px solid #af8382;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+.input2-date label {
+  color: #e9dcd6;
+  font-family: "Montserrat", sans-serif;
+}
+
+.input2-date input {
+  background-color: #664242;
+  border: 1px solid #af8382;
+  color: #e9dcd6;
+  border-radius: 5px;
+  font-family: "Montserrat", sans-serif;
+}

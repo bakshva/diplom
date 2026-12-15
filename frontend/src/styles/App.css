@@ -1,0 +1,52 @@
+.panel{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 260px;
+    transform: translateX(-100%);
+    transition: 0.3s;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    background-color: #e9dcd6;
+    color: #664242;
+    border-radius: 10px;
+    border: 1px solid #af8382;
+    padding: 12px 16px;
+}
+.panel.open{
+    transform: translateX(0);
+}
+
+.panel button{
+    width: 100%;
+    text-align:left;
+    background: transparent;
+    border: none;
+    padding: 14px 30px;
+    font-family:'Cormorant SC', serif;
+    color: #664242;
+    cursor: pointer;
+    font-size: 20px; 
+}
+
+.panel button:hover{
+    background-color: #af8382;
+}
+
+.button-page{
+    position:fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 50;
+     background-color: #e9dcd6;
+    color: #664242;
+    border-radius: 10px;
+    border: 1px solid #af8382;
+    padding: 12px 16px;
+}
+
+.page-content{
+    padding-top: 30px;
+}
